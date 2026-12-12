@@ -21,7 +21,7 @@ L'application est en **français** et suit le **thème clair ou sombre** du tél
 ### ▶ Vidéo de démonstration
 
 Une démonstration de l'interface est disponible ici :
-**[docs/video-presentation.mp4](docs/video-presentation.mp4)** (7 min 06, 41 Mo)
+**[video/video-presentation.mp4](video/video-presentation.mp4)** (7 min 06, 41 Mo)
 
 > Astuce : si le fichier ne se lit pas dans le navigateur, téléchargez-le avec le bouton
 > **Download** de GitHub puis ouvrez-le avec VLC, ou depuis Windows avec le lecteur vidéo.
