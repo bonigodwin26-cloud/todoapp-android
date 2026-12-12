@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Videos a la racine : la version publiee est celle de docs/
+/*.mp4
